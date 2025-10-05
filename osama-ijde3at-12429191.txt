@@ -1,0 +1,3 @@
+e01185f HEAD@{0}: checkout: moving from master to osama-ijde3at-12429191
+e01185f HEAD@{1}: Branch: renamed refs/heads/master to refs/heads/master
+e01185f HEAD@{3}: commit (initial): Add index.html for Web Assignment 1
